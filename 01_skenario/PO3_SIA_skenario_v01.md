@@ -17,13 +17,13 @@ dan memberikan catatan keputusan.
 | SIA-R05 | Mahasiswa dapat melihat status pengajuan KRS. |
 
 # 3 Asumsi dan aturan
-- Pengguna telah terautentikasi.
-- Data mata kuliah, prasyarat, dan jadwal tersedia.
-- Validasi gagal menyebabkan pengajuan belum berhasil tersimpan.
-- Mengunduh bukti bukan syarat keberhasilan pengajuan.
-- KRS yang tersimpan belum berarti disetujui.
-- Pembayaran, pengisian nilai, dan implementasi basis data berada di luar tugas.
-- Admin akademik tidak dimasukkan sebagai aktor pada model KRS ini karena tidak terlibat dalam skenario tugas praktik.
+Pengguna telah terautentikasi.
+Data mata kuliah, prasyarat, dan jadwal tersedia.
+-Validasi gagal menyebabkan pengajuan belum berhasil tersimpan.
+-Mengunduh bukti bukan syarat keberhasilan pengajuan.
+-KRS yang tersimpan belum berarti disetujui.
+-Pembayaran, pengisian nilai, dan implementasi basis data berada di luar tugas.
+-Admin akademik tidak dimasukkan sebagai aktor pada model KRS ini karena tidak terlibat dalam skenario tugas praktik.
 
 ## 4 Aktor
 
