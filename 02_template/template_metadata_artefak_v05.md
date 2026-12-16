@@ -5,7 +5,7 @@
 |Sumber kebutuhan |:|              LAB-R01; LAB-R02               |
 |Jenis/status     |:|      SKENARIO USE CASE      |
 |Kakas            |:|                   drow.io            |
-|Pembuat          |:|          Rani nurcahyani - 2406103yusepnurholis - 2406095            |
+|Pembuat          |:|          Rani nurcahyani - 2406103            |
 |Versi dan tanggal|:|         v01 / 28 - 10 -2026          |
 |Asumsi           |:|Hak akses sesuai; autentikasi di luar latihan|
 |Pemeriksaan      |:|               [hasil review]                |
